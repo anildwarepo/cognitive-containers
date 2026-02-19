@@ -1,0 +1,127 @@
+
+@linux_docker_container_endpoint = http://10.0.0.9:5000
+
+@docker_container_endpoint = http://localhost:5000
+@azure_endpoint = {{$processEnv AZURE_LANGUAGE_ENDPOINT}}
+
+@api-key = {{$processEnv AZURE_LANGUAGE_API_KEY}}
+POST {{docker_container_endpoint}}/language/:analyze-text?api-version=2025-05-15-preview
+Content-Type: application/json
+
+{
+    "kind": "PiiEntityRecognition",
+    "parameters": {
+        "modelVersion": "latest"
+    },
+    "analysisInput":{
+        "documents":[
+            {
+                "id":"1",
+                "language": "en",
+                "text": "Please reach out to John Doe with date of birth 01/01/1990. and password '&&^wqeri_9(&^^ii992324'. Please also provide the SSN 123-45-6789."
+            }
+        ]
+    }
+}
+
+
+
+POST {{docker_container_endpoint}}/language/:analyze-text?api-version=2025-11-15-preview
+Content-Type: application/json
+
+{
+    "kind": "PiiEntityRecognition",
+    "parameters": {
+        "modelVersion": "latest"
+    },
+    "analysisInput":{
+        "documents":[
+            {
+                "id":"1",
+                "language": "en",
+                "text": "Please reach out to John Doe with date of birth 01/01/1990. and password '&&^wqeri_9(&^^ii992324'. Please also provide the SSN 123-45-6789."
+            }
+        ]
+    }
+}
+
+
+
+POST {{docker_container_endpoint}}/language/:analyze-text?api-version=2022-05-01
+Content-Type: application/json
+
+{
+  "kind": "PiiEntityRecognition",
+  "parameters": {
+    "modelVersion": "latest",
+    "piiCategories": [
+      "Person", "DateOfBirth", "USSocialSecurityNumber", "Password"
+    ]
+  },
+  "analysisInput": {
+    "documents": [
+      {
+        "id": "1",
+        "language": "en",
+        "text": "Please reach out to John Doe with date of birth 01/01/1990. and password '&&^wqeri_9(&^^ii992324'. Please also provide the SSN 123-45-6789."
+      }
+    ]
+  }
+}
+
+POST {{linux_docker_container_endpoint}}/language/:analyze-text?api-version=2025-11-15-preview
+Content-Type: application/json
+
+{
+  "kind": "PiiEntityRecognition",
+  "parameters": {
+    "modelVersion": "latest",
+    "piiCategories": [
+      "Person", "DateOfBirth", "USSocialSecurityNumber", "Password"
+    ],
+   
+  },
+  "analysisInput": {
+    "documents": [
+      {
+        "id": "1",
+        "language": "en",
+        "text": "Please reach out to John Doe with date of birth 01/01/1990. and password '&&^wqeri_9(&^^ii992324'. Please also provide the SSN 123-45-6789."
+      }
+    ]
+  }
+}
+
+
+< payload.json
+
+
+
+POST {{azure_endpoint}}/language/:analyze-text?api-version=2025-11-15-preview
+Content-Type: application/json
+Ocp-Apim-Subscription-Key: {{api-key}}
+
+
+< payload1.json
+
+
+
+POST {{azure_endpoint}}/language/:analyze-text?api-version=2025-11-15-preview
+Content-Type: application/json
+Ocp-Apim-Subscription-Key: {{api-key}}
+
+{
+    "kind": "PiiEntityRecognition",
+    "parameters": {
+        "modelVersion": "2025-08-01-preview"
+    },
+    "analysisInput":{
+        "documents":[
+            {
+                "id":"1",
+                "language": "en",
+                "text": "Please reach out to John Doe with date of birth 01/01/1990. and password '&&^wqeri_9(&^^ii992324'. Please also provide the SSN 123-45-6789."
+            }
+        ]
+    }
+}

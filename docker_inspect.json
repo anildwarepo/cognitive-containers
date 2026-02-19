@@ -1,0 +1,286 @@
+{
+	"Id": "de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7",
+	"Created": "2025-12-17T03:57:31.535708856Z",
+	"Path": "dotnet",
+	"Args": [
+		"Microsoft.CloudAI.Containers.EntityONNX.dll",
+		"Eula=accept",
+		"Billing=${AZURE_BILLING_ENDPOINT}",
+		"ApiKey=${AZURE_CONTAINER_API_KEY}"
+	],
+	"State": {
+		"Status": "running",
+		"Running": true,
+		"Paused": false,
+		"Restarting": false,
+		"OOMKilled": false,
+		"Dead": false,
+		"Pid": 7006,
+		"ExitCode": 0,
+		"Error": "",
+		"StartedAt": "2025-12-17T03:57:32.289452747Z",
+		"FinishedAt": "0001-01-01T00:00:00Z"
+	},
+	"Image": "sha256:4842f99732fa477ef9afc0ca953a782c5716a99db4ec2086884f9e09c9e17345",
+	"ResolvConfPath": "/var/lib/docker/containers/de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7/resolv.conf",
+	"HostnamePath": "/var/lib/docker/containers/de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7/hostname",
+	"HostsPath": "/var/lib/docker/containers/de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7/hosts",
+	"LogPath": "/var/lib/docker/containers/de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7/de26d41686abeb014d832a2b899170b29bab01f05fc55a83a46012109d4a32e7-json.log",
+	"Name": "/xenodochial_tu",
+	"RestartCount": 0,
+	"Driver": "overlayfs",
+	"Platform": "linux",
+	"MountLabel": "",
+	"ProcessLabel": "",
+	"AppArmorProfile": "",
+	"ExecIDs": null,
+	"HostConfig": {
+		"Binds": null,
+		"ContainerIDFile": "",
+		"LogConfig": {
+			"Type": "json-file",
+			"Config": {}
+		},
+		"NetworkMode": "bridge",
+		"PortBindings": {
+			"5000/tcp": [
+				{
+					"HostIp": "",
+					"HostPort": "5000"
+				}
+			]
+		},
+		"RestartPolicy": {
+			"Name": "no",
+			"MaximumRetryCount": 0
+		},
+		"AutoRemove": true,
+		"VolumeDriver": "",
+		"VolumesFrom": null,
+		"ConsoleSize": [
+			30,
+			120
+		],
+		"CapAdd": null,
+		"CapDrop": null,
+		"CgroupnsMode": "private",
+		"Dns": null,
+		"DnsOptions": [],
+		"DnsSearch": [],
+		"ExtraHosts": null,
+		"GroupAdd": null,
+		"IpcMode": "private",
+		"Cgroup": "",
+		"Links": null,
+		"OomScoreAdj": 0,
+		"PidMode": "",
+		"Privileged": false,
+		"PublishAllPorts": false,
+		"ReadonlyRootfs": false,
+		"SecurityOpt": null,
+		"UTSMode": "",
+		"UsernsMode": "",
+		"ShmSize": 67108864,
+		"Runtime": "runc",
+		"Isolation": "",
+		"CpuShares": 0,
+		"Memory": 8589934592,
+		"NanoCpus": 6000000000,
+		"CgroupParent": "",
+		"BlkioWeight": 0,
+		"BlkioWeightDevice": [],
+		"BlkioDeviceReadBps": [],
+		"BlkioDeviceWriteBps": [],
+		"BlkioDeviceReadIOps": [],
+		"BlkioDeviceWriteIOps": [],
+		"CpuPeriod": 0,
+		"CpuQuota": 0,
+		"CpuRealtimePeriod": 0,
+		"CpuRealtimeRuntime": 0,
+		"CpusetCpus": "",
+		"CpusetMems": "",
+		"Devices": [],
+		"DeviceCgroupRules": null,
+		"DeviceRequests": null,
+		"MemoryReservation": 0,
+		"MemorySwap": 17179869184,
+		"MemorySwappiness": null,
+		"OomKillDisable": null,
+		"PidsLimit": null,
+		"Ulimits": [],
+		"CpuCount": 0,
+		"CpuPercent": 0,
+		"IOMaximumIOps": 0,
+		"IOMaximumBandwidth": 0,
+		"MaskedPaths": [
+			"/proc/acpi",
+			"/proc/asound",
+			"/proc/interrupts",
+			"/proc/kcore",
+			"/proc/keys",
+			"/proc/latency_stats",
+			"/proc/sched_debug",
+			"/proc/scsi",
+			"/proc/timer_list",
+			"/proc/timer_stats",
+			"/sys/devices/virtual/powercap",
+			"/sys/firmware"
+		],
+		"ReadonlyPaths": [
+			"/proc/bus",
+			"/proc/fs",
+			"/proc/irq",
+			"/proc/sys",
+			"/proc/sysrq-trigger"
+		]
+	},
+	"GraphDriver": {
+		"Data": null,
+		"Name": ""
+	},
+	"Mounts": [
+		{
+			"Type": "volume",
+			"Name": "539ec9c612e92bfeaa968303dd1ccc1b2983c47afc6abd64307ea165f80f295c",
+			"Source": "/var/lib/docker/volumes/539ec9c612e92bfeaa968303dd1ccc1b2983c47afc6abd64307ea165f80f295c/_data",
+			"Destination": "/output",
+			"Driver": "local",
+			"Mode": "",
+			"RW": true,
+			"Propagation": ""
+		}
+	],
+	"Config": {
+		"Hostname": "de26d41686ab",
+		"Domainname": "",
+		"User": "nonroot",
+		"AttachStdin": true,
+		"AttachStdout": true,
+		"AttachStderr": true,
+		"ExposedPorts": {
+			"5000/tcp": {}
+		},
+		"Tty": true,
+		"OpenStdin": true,
+		"StdinOnce": true,
+		"Env": [
+			"CloudAI__InputUnicodeCharacterLimit=10200",
+			"CloudAI__InputDataSettingsByAPI__V3__MaxBatchSize=20",
+			"PATH=/usr/local/sbin:/usr/local/bin:/usr/sbin:/usr/bin:/sbin:/bin",
+			"APP_UID=1654",
+			"ASPNETCORE_HTTP_PORTS=8080",
+			"DOTNET_RUNNING_IN_CONTAINER=true",
+			"DOTNET_VERSION=8.0.22",
+			"ASPNET_VERSION=8.0.22",
+			"ASPNETCORE_URLS=http://0.0.0.0:5000",
+			"ASPNETCORE_ENVIRONMENT=Production",
+			"LD_LIBRARY_PATH=:/app",
+			"DOTNET_SYSTEM_GLOBALIZATION_INVARIANT=false",
+			"CloudAI__SupportedLanguages=af,am,ar,as,az,bg,bn,bs,ca,cs,cy,da,de,el,en,es,et,eu,fa,fi,fr,ga,gl,gu,he,hi,hr,hu,hy,id,it,ja,ka,kk,km,kn,ko,ku,ky,lo,lt,lv,mg,mk,ml,mn,mr,ms,my,ne,nl,no,or,pa,pl,ps,pt-PT,pt-BR,ro,ru,sk,sl,so,sq,sr,ss,sv,sw,ta,te,th,tr,ug,uk,ur,uz,vi,zh-Hans,zh-Hant",
+			"CloudAI__UseLocalFiles=false",
+			"CloudAI__EnableLRO=false",
+			"CloudAI__UseTextRecognizers=true",
+			"CloudAI__PayloadUnicodeCharacterLimit=1524288",
+			"CloudAI__PropogateLabelsToSubwords=false",
+			"CloudAI__ModelVersions=2025-02-01",
+			"CloudAI__LatestStableModelVersion=2025-02-01",
+			"CloudAI__TextChunkSize=500",
+			"CloudAI__EntityCategoriesToReturn=Email,URL,Quantity_Number,PhoneNumber,IP,Choice_Boolean",
+			"CloudAI__SettingsFilesVersion=v6",
+			"CloudAI__EnableSkillsEntitylinking=false",
+			"CloudAI__TargetSkill=PiiEntityRecognition",
+			"EnableLRO=false",
+			"CloudAI__IsMCEInferenceSupported=true",
+			"CloudAI__EnableRegexRecognizer=true",
+			"CloudAI__RegexRulesPath=SettingsFiles/RegexRules",
+			"CloudAI__ModelZipFileName=model.onnx.zip",
+			"CloudAI__UseGPU=false",
+			"ENCRYPTION_KEY_NAMES=encryptionKey-NER-2025-02-01-20250327-14"
+		],
+		"Cmd": [
+			"Eula=accept",
+			"Billing=${AZURE_BILLING_ENDPOINT}",
+			"ApiKey=${AZURE_CONTAINER_API_KEY}"
+		],
+		"Image": "mcr.microsoft.com/azure-cognitive-services/textanalytics/pii:latest",
+		"Volumes": {
+			"/output": {}
+		},
+		"WorkingDir": "/app",
+		"Entrypoint": [
+			"dotnet",
+			"Microsoft.CloudAI.Containers.EntityONNX.dll"
+		],
+		"OnBuild": null,
+		"Labels": {
+			"com.visualstudio.msazure.image.build.buildnumber": "1.1.145278524-onprem-amd64",
+			"com.visualstudio.msazure.image.build.builduri": "vstfs:///Build/Build/145278524",
+			"com.visualstudio.msazure.image.build.definitionname": "API-TextAnalytics-Official-Containers_NetCore_Metered_Pii",
+			"com.visualstudio.msazure.image.build.repository.name": "API-TextAnalytics",
+			"com.visualstudio.msazure.image.build.repository.uri": "https://msazure.visualstudio.com/Cognitive%20Services/_git/API-TextAnalytics",
+			"com.visualstudio.msazure.image.build.sourcebranchname": "master",
+			"com.visualstudio.msazure.image.build.sourceversion": "260c5b17ff1949a3add0e0a7cc2f9474e16b7d26",
+			"com.visualstudio.msazure.image.system.teamfoundationcollectionuri": "https://msazure.visualstudio.com/",
+			"com.visualstudio.msazure.image.system.teamproject": "Cognitive Services"
+		},
+		"StopTimeout": 1
+	},
+	"NetworkSettings": {
+		"Bridge": "",
+		"SandboxID": "73583c911ccb270239649abbbc2f7fa4bd43c3c513030fde0722c0467fe1f93e",
+		"SandboxKey": "/var/run/docker/netns/73583c911ccb",
+		"Ports": {
+			"5000/tcp": [
+				{
+					"HostIp": "0.0.0.0",
+					"HostPort": "5000"
+				},
+				{
+					"HostIp": "::",
+					"HostPort": "5000"
+				}
+			]
+		},
+		"HairpinMode": false,
+		"LinkLocalIPv6Address": "",
+		"LinkLocalIPv6PrefixLen": 0,
+		"SecondaryIPAddresses": null,
+		"SecondaryIPv6Addresses": null,
+		"EndpointID": "",
+		"Gateway": "",
+		"GlobalIPv6Address": "",
+		"GlobalIPv6PrefixLen": 0,
+		"IPAddress": "",
+		"IPPrefixLen": 0,
+		"IPv6Gateway": "",
+		"MacAddress": "",
+		"Networks": {
+			"bridge": {
+				"IPAMConfig": null,
+				"Links": null,
+				"Aliases": null,
+				"MacAddress": "ea:d5:85:bf:16:f9",
+				"DriverOpts": null,
+				"GwPriority": 0,
+				"NetworkID": "5caef9224ef695c4fde849627fff38ae59df59f3f797ad94490f191eae9e7d6d",
+				"EndpointID": "eb63ae8c750ce453dfd513e8e3f36a96c42d2281c57e9057bc8570fbb86d5e0d",
+				"Gateway": "172.17.0.1",
+				"IPAddress": "172.17.0.2",
+				"IPPrefixLen": 16,
+				"IPv6Gateway": "",
+				"GlobalIPv6Address": "",
+				"GlobalIPv6PrefixLen": 0,
+				"DNSNames": null
+			}
+		}
+	},
+	"ImageManifestDescriptor": {
+		"mediaType": "application/vnd.oci.image.manifest.v1+json",
+		"digest": "sha256:e3cc91cad79f96dbf867c0b1cfe12fa5873ecce27851967e0f178f662af75141",
+		"size": 2778,
+		"platform": {
+			"architecture": "amd64",
+			"os": "linux"
+		}
+	}
+}

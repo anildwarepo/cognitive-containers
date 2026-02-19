@@ -1,0 +1,16 @@
+{
+  "kind": "PiiEntityRecognition",
+  "parameters": {
+    "modelVersion": "latest",
+    "piiCategories": [ "Password" ]
+  },
+  "analysisInput": {
+    "documents": [
+      {
+        "id": "1",
+        "language": "en",
+        "text": "My login password is 'MyStr0ngP@ssw0rd!'."
+      }
+    ]
+  }
+}

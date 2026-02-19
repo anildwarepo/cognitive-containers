@@ -1,0 +1,20 @@
+{
+    "kind": "PiiEntityRecognition",
+   "parameters": {
+    "modelVersion": "latest",
+    "piiCategories": ["Default", "Password"],
+    "confidenceScoreThreshold": {
+        "default": 0.3
+    },
+    "disableEntityValidation": true
+    },
+    "analysisInput":{
+        "documents":[
+            {
+                "id":"1",
+                "language": "en",
+                "text": "Please reach out to John Doe with date of birth 01/01/1990. and password 'wqeriii992324'. Please also provide the SSN 123-45-6789."
+            }
+        ]
+    }
+}

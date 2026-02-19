@@ -1,0 +1,14 @@
+{
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Generate Synth PII (100MB / 10 files)",
+      "type": "debugpy",
+      "request": "launch",
+      "program": "${file}",
+      "console": "integratedTerminal",
+      "justMyCode": true,
+      "args": ["--output-dir", "out", "--total-mb", "100", "--files", "10"]
+    }
+  ]
+}
